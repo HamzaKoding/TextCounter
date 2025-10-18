@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Text Counter</string>
+    <string name="hint">Enter your text here</string>
+    <string name="button">Count</string>
+    <string name="select">Select what to count</string>
+    <string name="result">Result:</string>
+    <string name="empty">Please enter text!</string>
+</resources>
